@@ -1,1 +1,1 @@
-* 12/6: modified galSBP.py in kungpao to include pixel scale in output file `sma` column
+* 12/6: modified `galSBP.py` in _kungpao_ to include pixel scale multiplied in `sma` column of output file
