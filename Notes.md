@@ -1,0 +1,1 @@
+* 12/6: modified galSBP.py in kungpao to include pixel scale in output file `sma` column
