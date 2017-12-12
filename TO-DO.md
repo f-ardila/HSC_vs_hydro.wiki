@@ -3,6 +3,7 @@
 * SMF figure for Illustris + TNG
 * projection effects
 * masking
+* look at galaxies which dip in 1D profile at low r
 
 ## TO add to code:
 * <del> separate scripts (1 to run isophote fitting on all galaxies and output iso files, 1 to use iso files to plot)
