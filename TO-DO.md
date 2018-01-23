@@ -1,6 +1,6 @@
 
-* look at Song notebook and SMF with Illustris
-* SMF figure for Illustris + TNG
+* <del> look at Song notebook and SMF with Illustris
+* <del> SMF figure for Illustris + TNG
 * projection effects
 * masking
 * look at galaxies which dip in 1D profile at low r
@@ -10,6 +10,6 @@
 * way to plot isophote maps from output files
 
 ## TO add to paper:
-* SMF figure
+* SMF figures
 * notation for mass from catalog and mass in postage stamps. Write in the draft the typical difference between the two. And get the mean difference for all the galaxies, and put that number in the paper.
 
