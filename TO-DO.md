@@ -11,5 +11,7 @@
 
 ## TO add to paper:
 * SMF figures
+* surface brightness profiles in 2 mass bins + curve of growth in 1. for Illustris+TNG x 5 to fill in.
+* satellite tests
 * notation for mass from catalog and mass in postage stamps. Write in the draft the typical difference between the two. And get the mean difference for all the galaxies, and put that number in the paper.
 
