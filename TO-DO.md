@@ -4,13 +4,14 @@
 * projection effects
 * masking
 * look at galaxies which dip in 1D profile at low r
+* different ways of counting total galaxy mass for each simulation. Maybe use mass out to 300kpc.
 
 ## TO add to code:
 * <del> separate scripts (1 to run isophote fitting on all galaxies and output iso files, 1 to use iso files to plot)
 * way to plot isophote maps from output files
 
 ## TO add to paper:
-* SMF figures
+* <del> SMF figures
 * surface brightness profiles in 2 mass bins + curve of growth in 1. for Illustris+TNG x 5 to fill in.
 * satellite tests
 * notation for mass from catalog and mass in postage stamps. Write in the draft the typical difference between the two. And get the mean difference for all the galaxies, and put that number in the paper.
