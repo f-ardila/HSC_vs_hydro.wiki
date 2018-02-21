@@ -11,7 +11,7 @@
 * way to plot isophote maps from output files
 
 ## TO add to paper:
-* <del> SMF figures </del>
+* <del> SMF figures 
   * SMF figures description in paper (8.3)
 * surface brightness profiles in 2 mass bins + curve of growth in 1. for Illustris+TNG x 5 to fill in.
 * satellite tests (6.1)
