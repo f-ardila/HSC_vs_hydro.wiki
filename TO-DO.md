@@ -14,6 +14,6 @@
 * <del> SMF figures 
   * SMF figures description in paper (8.3)
 * surface brightness profiles in 2 mass bins + curve of growth in 1. for Illustris+TNG x 5 to fill in.
-* satellite tests (6.1)
+* <del> satellite tests (6.1)
 * Compare mass values. Write in the draft the typical difference between the two. And get the mean difference for all the galaxies, and put that number in the paper. (7.1)
 
