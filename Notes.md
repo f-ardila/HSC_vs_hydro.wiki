@@ -2,3 +2,4 @@
 * 12/7: took 2.5 hours to run on all Illustris+TNG galaxies (574)
 * 1/18: No need for bootstrapping errors in SMFs, Poisson error is enough. Bootstrapping would need to be done along different areas in the sky to account for mass fluctuations, as with DS pipeline, not just within sample.
 * 2/21: Integrated mass was WAY larger than catalog mass. Removed `ellipOut['sma']=ellipOut['sma']*pix` from `galSBP.py` which I had added at some point. Seems to be fixed now.
+* 2/22: Mass-offset may be due to missing integration at center of galaxy which is not properly summed by profile fitting.
