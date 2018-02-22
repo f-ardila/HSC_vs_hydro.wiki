@@ -1,3 +1,4 @@
 * 12/6: modified `galSBP.py` in **_kungpao_** to include pixel scale multiplied in `sma` column of output file
 * 12/7: took 2.5 hours to run on all Illustris+TNG galaxies (574)
 * 1/18: No need for bootstrapping errors in SMFs, Poisson error is enough. Bootstrapping would need to be done along different areas in the sky to account for mass fluctuations, as with DS pipeline, not just within sample.
+* 2/21: Integrated mass was WAY larger than catalog mass. Removed `ellipOut['sma']=ellipOut['sma']*pix` from `galSBP.py` which I had added at some point. Seems to be fixed now.
