@@ -6,6 +6,7 @@
 * look at galaxies which dip in 1D profile at low r
 * different ways of counting total galaxy mass for each simulation. Maybe use mass out to 300kpc.
 * calculate 2D aperture masses and compare to 1D.
+* check that catalog mass only includes central galaxy.
 
 ## TO add to code:
 * <del> separate scripts (1 to run isophote fitting on all galaxies and output iso files, 1 to use iso files to plot)
