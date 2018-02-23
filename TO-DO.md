@@ -5,6 +5,7 @@
 * masking
 * look at galaxies which dip in 1D profile at low r
 * different ways of counting total galaxy mass for each simulation. Maybe use mass out to 300kpc.
+* calculate 2D aperture masses and compare to 1D.
 
 ## TO add to code:
 * <del> separate scripts (1 to run isophote fitting on all galaxies and output iso files, 1 to use iso files to plot)
@@ -16,6 +17,7 @@
 * <del> surface brightness profiles in 2 mass bins + curve of growth in 1. for Illustris+TNG x 5 to fill in.
 * <del> satellite tests (6.1)
 * Compare mass values. Write in the draft the typical difference between the two. And get the mean difference for all the galaxies, and put that number in the paper. (7.1)
+* blue things in paper
 
 ### Modify plots
 *
