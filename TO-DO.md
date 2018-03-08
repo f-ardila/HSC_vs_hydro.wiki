@@ -11,7 +11,7 @@
 ## TO add to code:
 * <del> separate scripts (1 to run isophote fitting on all galaxies and output iso files, 1 to use iso files to plot)
 * way to plot isophote maps from output files
-* for 2D masses, always select object closest to center
+* <del> for 2D masses, always select object closest to center
 
 ## TO add to paper:
 * <del> SMF figures 
