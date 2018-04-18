@@ -4,3 +4,4 @@
 * 2/21: Integrated mass was WAY larger than catalog mass. Removed `ellipOut['sma']=ellipOut['sma']*pix` from `galSBP.py` which I had added at some point. Seems to be fixed now.
 * 2/22: Mass-offset may be due to missing integration at center of galaxy which is not properly summed by profile fitting.
 * 4/13: iso ellipses were off by 90 degrees from galaxy, so I changed the definition in calling galSBP to `theta* -180. / np.pi` (added negative sign)
+* 4/17: in iso table, `sbp = -2.5 * np.log10(intens / exptime / (pix_arcsec ** 2)) + zeropoint`
