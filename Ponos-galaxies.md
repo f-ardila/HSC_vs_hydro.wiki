@@ -16,4 +16,4 @@ properties of the two halos and a figure with their  merger histories. Hope this
 
 ![](http://iopscience.iop.org/0004-637X/824/2/144/suppdata/apjaa24a6t1_lr.gif)
 
-![](http://iopscience.iop.org/0004-637X/824/2/144/downloadHRFigure/figure/apjaa24a6f1)
+![](http://iopscience.iop.org/0004-637X/824/2/144/downloadHRFigure/figure/apjaa24a6f1.jpeg)
