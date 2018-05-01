@@ -15,3 +15,5 @@ was ΩM = 0.272, ΩΛ = 0.728, Ωb = 0.0455, σ8 = 0.807, ns = 0.961, and H0 = 7
 properties of the two halos and a figure with their  merger histories. Hope this helps.
 
 ![](http://iopscience.iop.org/0004-637X/824/2/144/suppdata/apjaa24a6t1_lr.gif)
+
+![](http://iopscience.iop.org/0004-637X/824/2/144/downloadHRFigure/figure/apjaa24a6f1)
