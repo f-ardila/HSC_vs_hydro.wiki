@@ -17,3 +17,6 @@ properties of the two halos and a figure with their  merger histories. Hope this
 ![](http://iopscience.iop.org/0004-637X/824/2/144/suppdata/apjaa24a6t1_lr.gif)
 
 ![](http://cdn.iopscience.com/images/0004-637X/824/2/144/Full/apjaa24a6f1_lr.jpg)
+
+* fixed halo mass comparisons: 
+Here is how we can do the comparisons: take the halos mass from Piero, select all halos in the model within this mass range, and then predict the distribution in M100. Then draw a sample from the data with the same M100 distribution. Then overplot Ponos V with this galaxy sample. This will be comparing at fixed halo mass without needing to do the lensing again.
