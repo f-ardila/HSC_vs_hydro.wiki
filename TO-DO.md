@@ -12,6 +12,7 @@
 * add HSC curve of growth
 * M_halo matching for Illustris and TNG
 * dropping profiles with fuzz
+* check extrapolation again
 
 ## TO add to code:
 * <del> separate scripts (1 to run isophote fitting on all galaxies and output iso files, 1 to use iso files to plot)
