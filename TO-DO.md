@@ -9,6 +9,7 @@
 * check that catalog mass only includes central galaxy.
 * look at baryon fraction as a function of halo mass. seems to be most important for agn feedback in hydro sims
 * match sims and hsc by number density
+* add HSC curve of growth
 
 ## TO add to code:
 * <del> separate scripts (1 to run isophote fitting on all galaxies and output iso files, 1 to use iso files to plot)
