@@ -2,13 +2,13 @@
 * <del> look at Song notebook and SMF with Illustris
 * <del> SMF figure for Illustris + TNG
 * projection effects
-* masking
-* look at galaxies which dip in 1D profile at low r
-* different ways of counting total galaxy mass for each simulation. Maybe use mass out to 300kpc.
+* <del> masking
+* <del> look at galaxies which dip in 1D profile at low r
+* <del> different ways of counting total galaxy mass for each simulation. Maybe use mass out to 300kpc.
 * <del> calculate 2D aperture masses and compare to 1D.
-* check that catalog mass only includes central galaxy.
+* <del> check that catalog mass only includes central galaxy.
 * look at baryon fraction as a function of halo mass. seems to be most important for agn feedback in hydro sims
-* match sims and hsc by number density
+* <del> match sims and hsc by number density
 * add HSC curve of growth
 * M_halo matching for Illustris and TNG
 * dropping profiles with fuzz
@@ -18,6 +18,7 @@
 * <del> separate scripts (1 to run isophote fitting on all galaxies and output iso files, 1 to use iso files to plot)
 * way to plot isophote maps from output files
 * <del> for 2D masses, always select object closest to center
+* clean up functions to extract masses and isos. more flexibility with components and projection
 
 ## TO add to paper:
 * <del> SMF figures 
