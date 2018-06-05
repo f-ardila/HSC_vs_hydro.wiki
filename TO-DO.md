@@ -10,8 +10,8 @@
 * look at baryon fraction as a function of halo mass. seems to be most important for agn feedback in hydro sims
 * <del> match sims and hsc by number density
 * add HSC curve of growth
-* M_halo matching for Illustris and TNG
-* dropping profiles with fuzz
+* <del> M_halo matching for Illustris and TNG
+* <del> dropping profiles with fuzz (no difference)
 * check extrapolation again
 
 ## TO add to code:
