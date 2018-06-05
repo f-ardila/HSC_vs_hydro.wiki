@@ -2,6 +2,9 @@
     masses = [m_cat, m_post, m_post_icl, m_1d_10, m_1d_30, m_1d_100, m_2d_10,
             m_2d_30, m_2d_100, extrap_mass]
 
+    1d_masses = [m_1d_10, m_1d_30, m_1d_100, m_1d_500, m_1d_800]
+    2d_masses = [m_2d_10, m_2d_30, m_2d_100, m_2d_500, m_2d_800]
+
 
 #### Catalog: 
 * sum of all particles.
