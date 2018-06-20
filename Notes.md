@@ -6,4 +6,4 @@
 * 4/13: iso ellipses were off by 90 degrees from galaxy, so I changed the definition in calling galSBP to `theta* -180. / np.pi` (added negative sign)
 * 4/17: in iso table, `sbp = -2.5 * np.log10(intens / exptime / (pix_arcsec ** 2)) + zeropoint`
 * 5/16: power law fit with constant (`c0 + x**m * c`), often fails (produces nan or does not converge), so we use power law without constant (`x**m * c`)
-* 6/20: modified `galSBP.py` in **_kungpao_** to allow for variable sigma clipping
+* 6/20: <del> modified `galSBP.py` in **_kungpao_** to allow for variable sigma clipping</del> (already exists in Song's code)
