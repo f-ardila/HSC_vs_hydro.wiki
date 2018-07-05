@@ -13,6 +13,8 @@
 * <del> M_halo matching for Illustris and TNG
 * <del> dropping profiles with fuzz (no difference)
 * check extrapolation again
+* M_{halo} vs. M_{30}, M{10}
+* change M_{halo} bins: 4 with M_{halo} > 13
 
 ## TO add to code:
 * <del> separate scripts (1 to run isophote fitting on all galaxies and output iso files, 1 to use iso files to plot)
