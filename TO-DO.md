@@ -31,5 +31,5 @@
 * blue things in paper
 
 ### Modify plots
-*
-*
+*  accompany the stellar mass profiles always with the stellar shape profiles to provide guidance as to the degeneracy between "how much mass there is" and "how it is distributed along the major axis". (Annalisa email 7/18/18)
+* every plot was shown together with a bottom subpanel showing the ratios between the sims and the HSC data, otherwise it is hard to obtain a quantitative idea of the (dis)agreement. (Annalisa email 7/18/18)
