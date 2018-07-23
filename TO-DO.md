@@ -9,12 +9,12 @@
 * <del> check that catalog mass only includes central galaxy.
 * look at baryon fraction as a function of halo mass. seems to be most important for agn feedback in hydro sims
 * <del> match sims and hsc by number density
-* add HSC curve of growth
+* <del>add HSC curve of growth
 * <del> M_halo matching for Illustris and TNG
 * <del> dropping profiles with fuzz (no difference)
 * check extrapolation again
-* M_{halo} vs. M_{30}, M{10}
-* change M_{halo} bins: 4 with M_{halo} > 13
+*<del> M_{halo} vs. M_{30}, M{10}
+* <del>change M_{halo} bins: 4 with M_{halo} > 13
 * compare lensing signals directly between the data and the sims. For this we need a sub-sampling of the DM particles for TNG and Illustirs 
 
 ## TO add to code:
