@@ -1,3 +1,4 @@
+http://www.illustris-project.org/data/docs/specifications/
 # Data
 * 339 galaxies with log(M)>11.2
 * 2 galaxies raised error in fitting isophotes (9 and 142)
