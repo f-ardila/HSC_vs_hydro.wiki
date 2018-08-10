@@ -1,5 +1,7 @@
+# Illustris
+
 http://www.illustris-project.org/data/docs/specifications/
-# Data
+## Data
 * 339 galaxies with log(M)>11.2
 * 2 galaxies raised error in fitting isophotes (9 and 142)
 
@@ -14,3 +16,8 @@ http://www.illustris-project.org/data/docs/specifications/
 * The names are prefix (`catsh_` and so on) plus the original catalog names: http://www.illustris-project.org/data/docs/specifications/
 * catalog mass: `catsh_SubhaloMassType[:, 4]`
 * `oshs` stands for “other subhalos”, as opposed to bound particles (no suffix) and `fuzz` (unbound particles)
+
+# TNG
+* 235 galaxies with log(M)>11.2
+* 2 galaxies raised error in fitting isophotes (26 and 109)
+* for `galaxies_tng75_11.2.hdf5`, pixel scale = 5.0 kpc/pixel
