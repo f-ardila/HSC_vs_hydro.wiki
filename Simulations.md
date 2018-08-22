@@ -1,9 +1,9 @@
-# Illustris
-
-http://www.illustris-project.org/data/docs/specifications/
-## Data
-* 339 galaxies with log(M)>11.2
-* 2 galaxies raised error in fitting isophotes (9 and 142)
+## Files
+https://www.cfa.harvard.edu/~bdiemer/illustris/stellarmaps/
+* all files: 300x300 pixels
+* `orig` = old Illustris; `tng75` = TNG100; `tng205` = TNG300 (75 and 205 are in Mpc/h units)
+* `highres` = 1 kpc/pixel (300x300 kpc); else 5.33 kpc/pixel (1.6x1.6 Mpc)
+ 
 
 ## Pixel scale
 * `stellar_map_size` (previously called `map_stars_size`) indicates the physical length on *EACH* side of the center. i.e. 300kpc means 600x600 kpc map
@@ -16,6 +16,11 @@ http://www.illustris-project.org/data/docs/specifications/
 * The names are prefix (`catsh_` and so on) plus the original catalog names: http://www.illustris-project.org/data/docs/specifications/
 * catalog mass: `catsh_SubhaloMassType[:, 4]`
 * `oshs` stands for “other subhalos”, as opposed to bound particles (no suffix) and `fuzz` (unbound particles)
+
+# Illustris
+http://www.illustris-project.org/data/docs/specifications/
+* 339 galaxies with log(M)>11.2
+* 2 galaxies raised error in fitting isophotes (9 and 142)
 
 # TNG
 * 235 galaxies with log(M)>11.2
