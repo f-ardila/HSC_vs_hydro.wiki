@@ -14,7 +14,8 @@
 * check extrapolation again
 *<del> M_{halo} vs. M_{30}, M{10}
 * <del>change M_{halo} bins: 4 with M_{halo} > 13
-* compare lensing signals directly between the data and the sims. For this we need a sub-sampling of the DM particles for TNG and Illustirs 
+* compare lensing signals directly between the data and the sims. For this we need a sub-sampling of the DM particles for TNG and Illustris
+* >reorganize `get_masses_iso` to make it more modular: add modules for 1D masses (10,30,100,500,800), 2D masses (10,30,100,500,800), extrapolated masses (300,500,800,1000), defined masses (cat, post, post+icl); output separate numpy arrays for each with labels for each column (always)
 
 ## TO add to code:
 * <del> separate scripts (1 to run isophote fitting on all galaxies and output iso files, 1 to use iso files to plot)
