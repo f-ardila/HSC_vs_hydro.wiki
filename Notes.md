@@ -8,3 +8,4 @@
 * 5/16: power law fit with constant (`c0 + x**m * c`), often fails (produces nan or does not converge), so we use power law without constant (`x**m * c`)
 * 6/20: <del> modified `galSBP.py` in **_kungpao_** to allow for variable sigma clipping</del> (already exists in Song's code)
 * 9/13: turns out for the extrapolated mass, I have been summing integration (from 100 to r) + measured (from 0 to 100). Previously I thought I was measuring out to 50, and integrating from 50.
+* 9/19: ellipticity in HSC measured with flux-weighted average of mid region (10-100kpc). ellipticity profiles with stage 2. Check slack and email for Song's response to Annalisa on circular apertures.
