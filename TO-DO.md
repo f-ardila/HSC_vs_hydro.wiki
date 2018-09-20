@@ -21,8 +21,8 @@
 * <del> separate scripts (1 to run isophote fitting on all galaxies and output iso files, 1 to use iso files to plot)
 * way to plot isophote maps from output files
 * <del> for 2D masses, always select object closest to center
-* clean up functions to extract masses and isos. more flexibility with components and projection
-* <del> make get_masses_isos() more modular (e.g. so that we can extract 2D masses without running everything all over)
+* more flexibility with components and projection
+* <del> clean up functions to extract masses and isos.make get_masses_isos() more modular (e.g. so that we can extract 2D masses without running everything all over)
 * function to make plots so that everything is the same and don't have to copy and paste each time
 
 ## TO add to paper:
