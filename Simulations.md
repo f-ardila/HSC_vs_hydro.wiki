@@ -21,8 +21,10 @@ https://www.cfa.harvard.edu/~bdiemer/illustris/stellarmaps/
 http://www.illustris-project.org/data/docs/specifications/
 * 339 galaxies with log(M)>11.2
 * 2 galaxies raised error in fitting isophotes (9 and 142)
+* color = `u'#d62728'`
 
 # TNG
 * 235 galaxies with log(M)>11.2
 * 2 galaxies raised error in fitting isophotes (26 and 109)
 * for `galaxies_tng75_11.2.hdf5`, pixel scale = 5.0 kpc/pixel
+* color = `u'#1f77b4'`
