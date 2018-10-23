@@ -4,3 +4,5 @@
 
 * Go over HSC masking and background subtraction with Song.
 
+* Feature of highres profiles at ~50kpc
+
