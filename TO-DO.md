@@ -16,6 +16,7 @@
 * <del>change M_{halo} bins: 4 with M_{halo} > 13
 * compare lensing signals directly between the data and the sims. For this we need a sub-sampling of the DM particles for TNG and Illustris
 * >reorganize `get_masses_iso` to make it more modular: add modules for 1D masses (10,30,100,500,800), 2D masses (10,30,100,500,800), extrapolated masses (300,500,800,1000), defined masses (cat, post, post+icl); output separate numpy arrays for each with labels for each column (always)
+* choose TNG galaxies with similar slope to HSC and pick those to determine extrapolation range
 
 ## TO add to code:
 * <del> separate scripts (1 to run isophote fitting on all galaxies and output iso files, 1 to use iso files to plot)
@@ -32,6 +33,7 @@
 * <del> satellite tests (6.1)
 * Compare mass values. Write in the draft the typical difference between the two. And get the mean difference for all the galaxies, and put that number in the paper. (7.1)
 * blue things in paper
+* add extrapolation compared to true profile plots
 
 ### Modify plots
 * "The running medians in the plot seem off to me. Namely, they do not seem to represent the actual behavior of the underlying points.
