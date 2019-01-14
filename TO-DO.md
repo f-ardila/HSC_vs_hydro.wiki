@@ -41,6 +41,6 @@
 Be careful with where you put the x and y of your bin: given a bin in M_halo, y = median(M100kpc in that bin) and x = median(M_halo in that bin). The median over the x values in a bin is usually much smaller than the geometric mean of the bin." (Annalisa email 7/18/18)
 *  "accompany the stellar mass profiles always with the stellar shape profiles to provide guidance as to the degeneracy between "how much mass there is" and "how it is distributed along the major axis". " (Annalisa email 7/18/18)
 * "every plot was shown together with a bottom subpanel showing the ratios between the sims and the HSC data, otherwise it is hard to obtain a quantitative idea of the (dis)agreement." (Annalisa email 7/18/18)
-
+* add error bars to main figure (m_halo vs m_100)
 ### Future papers:
 * projection effects
