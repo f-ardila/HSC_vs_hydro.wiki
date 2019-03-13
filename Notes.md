@@ -13,4 +13,4 @@
 * 9/19: ellipticity in HSC measured with flux-weighted average of mid region (10-100kpc). ellipticity profiles with stage 2. Check slack and email for Song's response to Annalisa on circular apertures.
 
 ## 2019
-* conda environment on my laptop started giving me errors after a long time of not using. decided to create new environment and errors went away.
+* 3/12: conda environment on my laptop started giving me errors after a long time of not using. decided to create new environment and errors went away.
