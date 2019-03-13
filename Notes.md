@@ -14,3 +14,4 @@
 
 ## 2019
 * 3/12: conda environment on my laptop started giving me errors after a long time of not using. decided to create new environment and errors went away.
+* 3/13: more errors when plotting kdes with seaborn. cloned root conda into hsc_hydro4 and now it seems to work
