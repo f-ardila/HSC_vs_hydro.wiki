@@ -1,3 +1,10 @@
+# Sample
+* Using only spectroscopic redshifts between 0.3 < z < 0.5
+* log M* > 11.2
+* catalog updated April 20th (there was a bug in conversion from light to mass)
+  * everything changed a little bit, but not too much
+
+
 # Weak lensing
 -------------
 ## Halo mass for HSC galaxies.  
